@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>邱子珆 Tzu-Yi Chiu | 護理專業規劃</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+        :root { --wood-dark: #5D4037; --wood-medium: #8D6E63; --warm-bg: #FDFCF8; }
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: var(--warm-bg); color: #4A4A4A; line-height: 1.8; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .glass-nav { background-color: rgba(253, 252, 248, 0.95); backdrop-blur: 12px; border-bottom: 1px solid rgba(141, 110, 99, 0.1); }
+        
+        /* 表格與卡片設計 */
+        .path-card { @apply bg-white p-8 rounded-[2rem] border border-stone-100 shadow-sm transition-all duration-300 h-full flex flex-col; }
+        .path-card:hover { transform: translateY(-5px); @apply shadow-xl border-[#8D6E63]/30; }
+        
+        .matrix-table { border-collapse: separate; border-spacing: 0; width: 100%; border-radius: 1.5rem; overflow: hidden; border: 1px solid #E5E7EB; }
+        /* 表頭字置中 */
+        .matrix-table th { @apply p-5 bg-[#8D6E63] text-white font-bold text-center text-sm tracking-wider; }
+        .matrix-table td { @apply p-5 border-b border-stone-100 text-sm leading-relaxed; }
+        
+        /* 針對比較項目欄位（第一欄 td）進行置中調整 */
+        .matrix-table td.compare-item { 
+            @apply font-bold bg-stone-50 text-center; 
+            vertical-align: middle; 
+        }
+        
+        .badge-clinical { @apply bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block; }
+        .badge-non-clinical { @apply bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block; }
+    </style>
+</head>
+<body class="pt-24">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-8 h-20 flex justify-between items-center">
+            <div class="text-2xl font-bold text-[#5D4037] serif italic tracking-tight">T.Y. Chiu</div>
+            <div class="hidden md:flex space-x-10 font-medium text-[#795548]">
+                <a href="#about" class="hover:text-[#5D4037] transition">關於我</a>
+                <a href="#career-logic" class="hover:text-[#5D4037] transition">生涯規劃</a>
+                <a href="#master-path" class="hover:text-[#5D4037] transition font-bold text-[#8D6E63]">碩士路徑解析</a>
+                <a href="#english-plan" class="hover:text-[#5D4037] transition">英文提升計畫</a>
+                <a href="#contact" class="hover:text-[#5D4037] transition">聯絡我</a>
+            </div>
+            <button class="md:hidden text-[#5D4037]" id="menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <section id="about" class="min-h-[70vh] flex items-center px-8">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-up">
+                <h1 class="text-5xl md:text-7xl font-bold text-[#4E342E] serif mb-6">邱子珆 <span class="text-[#8D6E63] italic">Tzu-Yi</span></h1>
+                <h2 class="text-xl text-[#8D6E63] tracking-[0.2em] mb-10 font-medium uppercase">Nursing Student | Pre-Practitioner</h2>
+                <p class="text-[#6D4C41] text-lg leading-relaxed mb-10">
+                    目前正處於護理專業起跑點的我，致力於將學術知識轉化為臨床溫度。我認為護理是一門結合數據科學與人性關懷的藝術。
+                </p>
+                <div class="flex gap-6">
+                    <a href="#contact" class="bg-[#5D4037] text-white px-10 py-5 rounded-full font-bold shadow-xl hover:bg-[#4E342E] transition flex items-center">
+                        <i data-lucide="message-square" class="mr-3 w-5 h-5"></i> 聯絡我
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center" data-aos="zoom-in">
+                <div class="w-72 h-72 bg-stone-100 rounded-full flex items-center justify-center border-[12px] border-white shadow-2xl relative">
+                    <i data-lucide="heart-handshake" class="w-28 h-28 text-[#BCAAA4]"></i>
+                    <div class="absolute -top-4 bg-white px-4 py-2 rounded-full shadow-md border border-stone-100">
+                        <i data-lucide="stethoscope" class="w-6 h-6 text-[#8D6E63]"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="career-logic" class="py-24 bg-[#F4F1EC]">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-[#4E342E] serif mb-4">生涯規劃與韌性維持</h2>
+                <p class="text-[#8D6E63] text-lg">紮根臨床實務，構建長期的職業心理防禦機制</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-white p-10 rounded-[2rem] border border-stone-100 shadow-sm" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold text-[#5D4037] mb-6 flex items-center">
+                        <span class="w-10 h-10 bg-[#8D6E63] text-white rounded-full flex items-center justify-center font-serif mr-4 shadow-md">1</span>
+                        第一階段：臨床磨練期 (1-2 年)
+                    </h3>
+                    <div class="space-y-4 text-[#795548] text-sm">
+                        <p><strong>● 目標設定：攻克 N2 階梯</strong><br>臨床工作滿兩年即可申請晉升。學習重症護理，並撰寫「案例分析」通過審查，提升專業邏輯與薪資待遇。</p>
+                        <p><strong>● 英文結合實務：</strong> 閱讀英文病歷與國外實證護理 (EBP) 文獻，為高階報告撰寫奠定基礎。</p>
+                        <p><strong>● 跨領域協作：</strong> 與醫療團隊溝通，累積未來進入醫藥產業所需的共通核心實力。</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-10 rounded-[2rem] border border-stone-100 shadow-sm" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold text-[#5D4037] mb-6 flex items-center">
+                        <span class="w-10 h-10 bg-[#8D6E63] text-white rounded-full flex items-center justify-center font-serif mr-4 shadow-md">2</span>
+                        第二階段：維持專業熱誠
+                    </h3>
+                    <div class="space-y-4 text-[#795548] text-sm">
+                        <p><strong>● 落實「微型正念」：</strong> 透過正念洗手感官覺察與病房前的一分鐘深呼吸，穩定焦慮感。</p>
+                        <p><strong>● 建立專業邊界：</strong> 區分病人需求與自身責任，學習理性說「不」，避免共情疲勞。</p>
+                        <p><strong>● 尋求導師與敘事療癒：</strong> 尋找榜樣導師並記錄感動時刻，重新連結職業初衷。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="master-path" class="py-24">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="text-4xl font-bold text-center text-[#4E342E] serif mb-4" data-aos="fade-up">碩士進修路徑深度解析</h2>
+            <p class="text-center text-[#8D6E63] mb-16" data-aos="fade-up">橫跨臨床專業實務與非臨床多元發展</p>
+            
+            <div class="mb-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-2 h-8 bg-emerald-600 rounded-full"></div>
+                    <h3 class="text-2xl font-bold text-[#4E342E]">一、 臨床類別：進階專業實務 (Clinical Focus)</h3>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="path-card" data-aos="fade-up">
+                        <span class="badge-clinical">專科護理師 (NP)</span>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2">● 核心：</p>
+                        <p class="text-xs text-[#795548] mb-4">病理生理學、鑑別診斷。碩士學位可將甄審年資縮短至 2 年。</p>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2 mt-auto">● 職能：</p>
+                        <p class="text-xs text-[#795548]">初步診斷、開立處方。月薪預期約 70-90k。</p>
+                    </div>
+                    <div class="path-card" data-aos="fade-up" data-aos-delay="100">
+                        <span class="badge-clinical">臨床護理專家 (CNS)</span>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2">● 核心：</p>
+                        <p class="text-xs text-[#795548] mb-4">專注特定領域卓越化（如腫瘤、重症）。</p>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2 mt-auto">● 職能：</p>
+                        <p class="text-xs text-[#795548]">臨床顧問，制定照護標準 (Guideline)，不一定參與行政。</p>
+                    </div>
+                    <div class="path-card" data-aos="fade-up" data-aos-delay="200">
+                        <span class="badge-clinical">護理助產組 (Midwifery)</span>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2">● 核心：</p>
+                        <p class="text-xs text-[#795548] mb-4">友善生產與母嬰健康照護。</p>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2 mt-auto">● 職能：</p>
+                        <p class="text-xs text-[#795548]">具備獨立執業權，可經營助產所或產後護理機構。</p>
+                    </div>
+                    <div class="path-card" data-aos="fade-up" data-aos-delay="300">
+                        <span class="badge-clinical">臨床研究護理師 (CRN)</span>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2">● 核心：</p>
+                        <p class="text-xs text-[#795548] mb-4">臨床試驗執行規範與受試者照護。</p>
+                        <p class="text-sm font-bold text-[#5D4037] mb-2 mt-auto">● 職能：</p>
+                        <p class="text-xs text-[#795548]">協助 PI 招募篩選、試驗執行及副作用監測。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-2 h-8 bg-blue-600 rounded-full"></div>
+                    <h3 class="text-2xl font-bold text-[#4E342E]">二、 非臨床類別：跨領域與數據發展 (Non-Clinical Focus)</h3>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="path-card" data-aos="fade-up">
+                        <span class="badge-non-clinical">護理資訊 (Informatics)</span>
+                        <p class="text-xs text-[#795548] mb-4">開發智慧護理系統 (E-charting) 與 AI 輔助工具。在科技業或資訊室擔任開發者。</p>
+                    </div>
+                    <div class="path-card" data-aos="fade-up" data-aos-delay="100">
+                        <span class="badge-non-clinical">公共衛生碩士 (MPH)</span>
+                        <p class="text-xs text-[#795548] mb-4">流行病學與健康政策。適合進入衛生機關或在藥廠擔任 CRA 進行分析。</p>
+                    </div>
+                    <div class="path-card" data-aos="fade-up" data-aos-delay="200">
+                        <span class="badge-non-clinical">科技整合法律 (科法所)</span>
+                        <p class="text-xs text-[#795548] mb-4">結合臨床處理醫事爭議。擔任醫療糾紛鑑定人員、法律諮詢或法規事務人員 (RA)。</p>
+                    </div>
+                    <div class="path-card" data-aos="fade-up" data-aos-delay="300">
+                        <span class="badge-non-clinical">長期照顧與管理</span>
+                        <p class="text-xs text-[#795548] mb-4">專注長照政策與日照中心經營。在長照體系擔任個案媒合資源規劃者。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div data-aos="zoom-in">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-2 h-8 bg-stone-500 rounded-full"></div>
+                    <h3 class="text-2xl font-bold text-[#4E342E]">三、 綜合評估建議</h3>
+                </div>
+                <div class="overflow-x-auto shadow-2xl rounded-2xl">
+                    <table class="matrix-table min-w-[800px] bg-white text-stone-600">
+                        <thead>
+                            <tr>
+                                <th class="w-32">比較項目</th>
+                                <th class="text-center">臨床類別 (NP/CNS/助產)</th>
+                                <th class="text-center">非臨床類別 (資訊/公衛/法律)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="compare-item">工作場域</td>
+                                <td>醫院第一線（診間、病房、產房）</td>
+                                <td>藥廠、科技公司、事務所、行政機關</td>
+                            </tr>
+                            <tr>
+                                <td class="compare-item">主要壓力</td>
+                                <td>病人病情變化、醫病關係處理</td>
+                                <td>數據準確性、法規嚴謹度、商業競爭</td>
+                            </tr>
+                            <tr>
+                                <td class="compare-item">語言要求</td>
+                                <td>需熟練閱讀英文臨床指引與最新文獻</td>
+                                <td class="text-red-700 font-medium">高，常需處理國際法規或跨國數據報告</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="english-plan" class="py-24 bg-[#5D4037] text-white">
+        <div class="max-w-6xl mx-auto px-8">
+            <h2 class="text-4xl font-bold text-center serif mb-16">英文提升計畫：90 分鐘番茄鐘</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-8 rounded-2xl border border-white/20">
+                    <h4 class="font-bold mb-2 text-[#D7CCC8]">番茄鐘 1：系統化獲取</h4>
+                    <p class="text-sm">著重文法核心結構理解，建立知識骨架。</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-2xl border border-white/20">
+                    <h4 class="font-bold mb-2 text-[#D7CCC8]">番茄鐘 2：程序化轉化</h4>
+                    <p class="text-sm">透過應用練習，將「知其然」轉化為直覺應用。</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-2xl border border-white/20">
+                    <h4 class="font-bold mb-2 text-[#D7CCC8]">番茄鐘 3：實戰微輸出</h4>
+                    <p class="text-sm">每 12 天一次 Easy Test 檢測，進行情境描述練習。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="contact" class="py-20 md:py-32 bg-[#F9F7F2]">
+    <div class="max-w-4xl mx-auto px-4 md:px-10 text-center">
+        <h3 class="text-3xl md:text-4xl font-bold text-[#4E342E] serif mb-8 md:mb-12">與我聯絡</h3>
+        
+        <div class="flex flex-col items-center gap-6 bg-white px-6 py-10 md:px-16 md:py-16 rounded-[2rem] md:rounded-[3rem] shadow-sm border border-stone-100 mx-auto">
+            <div class="p-4 md:p-5 bg-stone-50 rounded-full text-[#8D6E63]">
+                <i data-lucide="mail" class="w-8 h-8 md:w-10 md:h-10"></i>
+            </div>
+            <p class="text-lg md:text-xl text-[#8D6E63] font-medium tracking-wide leading-relaxed">
+                如有任何問題或建議，<br class="block md:hidden">歡迎透過電子郵件與我聯繫：
+            </p>
+            <a href="mailto:cynthiachiu0725@gmail.com" class="text-xl sm:text-2xl md:text-3xl text-[#5D4037] font-bold hover:text-[#8D6E63] transition-colors duration-300 break-all px-2">
+                cynthiachiu0725@gmail.com
+            </a>
+            <p class="text-base md:text-lg text-stone-400 mt-2 md:mt-4 italic font-serif">期待與您聯絡</p>
+        </div>
+    </div>
+</section>
+
+    <footer class="py-16 border-t border-stone-200 text-center text-[#BCAAA4]">
+        <p class="serif italic text-[#8D6E63] mb-4 text-2xl">Grounded in Care, Driven by Growth.</p>
+        <p class="text-lg">&copy; 2025 Tzu-Yi Chiu. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        lucide.createIcons();
+    </script>
+</body>
+</html>
